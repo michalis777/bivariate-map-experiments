@@ -1,0 +1,14 @@
+{
+  "name": "@masterkeef93/t1-bivariate-interactive",
+  "main": "e13873134fbf6d02@2924.js",
+  "version": "2924.0.0",
+  "homepage": "https://observablehq.com/@masterkeef93/t1-bivariate-interactive",
+  "author": {
+    "name": "masterkeef93",
+    "url": "https://observablehq.com/@masterkeef93"
+  },
+  "type": "module",
+  "peerDependencies": {
+    "@observablehq/runtime": "4 - 5"
+  }
+}

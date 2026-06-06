@@ -1,0 +1,14 @@
+{
+  "name": "a8cbef52a6aa52bf",
+  "main": "a8cbef52a6aa52bf@2921.js",
+  "version": "2921.0.0",
+  "homepage": "https://observablehq.com/d/a8cbef52a6aa52bf",
+  "author": {
+    "name": "masterkeef93",
+    "url": "https://observablehq.com/@masterkeef93"
+  },
+  "type": "module",
+  "peerDependencies": {
+    "@observablehq/runtime": "4 - 5"
+  }
+}
